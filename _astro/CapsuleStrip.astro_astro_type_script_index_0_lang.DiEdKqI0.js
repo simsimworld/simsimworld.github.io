@@ -1,0 +1,1 @@
+import{l as n,d as r}from"./store.DntMs4NF.js";const e=document.getElementById("capsule-strip"),s=n();if(s?.day===r()){const a=JSON.parse(e.dataset.names);e.classList.add("done"),e.querySelector("strong").textContent=e.dataset.done.replace("{name}",a[s.friend]??"");const t=e.querySelector("img");t.src=`/characters/profile/${s.friend}.svg`,t.hidden=!1}
