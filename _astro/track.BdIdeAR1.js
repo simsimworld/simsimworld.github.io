@@ -1,0 +1,1 @@
+import{c as e}from"./live.2EwAFhrU.js";const c=new Set;function f(a,t,s){a==="test_start"?(c.add(t),e("start",t)):a==="test_complete"?(c.has(t)||e("play",t),c.add(t),e("done",t,s)):a==="share_click"&&e("share",t)}function n(a,t={},s){t.test&&f(a,t.test,s);try{window.gtag?.("event",a,t)}catch{}}export{n as t};
